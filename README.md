@@ -14,7 +14,7 @@ const me = {
 
 ## 🎵 Moodifyr
 
-> A modern music player for discovering and organizing your music—search songs, save favorites, create and share playlists, follow others, explore community  playlists, and generate and share AI-powered mood and listening insights.
+> A modern music player for discovering and organizing your music—search songs, save favorites, create and share playlists, follow others, explore community  playlists, and generate and share personalized mood and listening insights.
 >
 >
 > **[moodifyr.xyz](https://moodifyr.xyz)**
@@ -23,7 +23,7 @@ const me = {
 
 ## 🧠 Remynd
 
-> An AI-powered personal memory space — save notes, links, images, quotes, and ideas in seconds, let AI organize and enrich them, and find anything later with natural-language search.
+> Your personal memory space. Save anything in seconds, find it instantly — no organizing needed. Keep everything in one place and search the way you naturally think.
 >
 >
 > **[remynd.hackr.space](https://remynd.hackr.space)**
